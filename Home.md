@@ -25,6 +25,7 @@ Happy developing!
 | Parameter        | Type | Example  | Info |
 | ------------- |:-------------:| -----|-|
 | title  | String | "Dummy Post" | post title / heading |
+| author  | String | "Dummy Author" | post author |
 | layout  | Layout | _post_ | applied layout (default: _post_) |
 | img_src   | String | "assets/images/img.png" | source to image that is displayed above post |
 | yt_video_id  | String | "oi6UI7clU5g" | ID of youtube video to display below post |
